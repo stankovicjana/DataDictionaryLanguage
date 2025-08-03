@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
+  <root>
+    <file name="ActionAspectDescriptorImpl.java">
+      <unit at="12,0,30,0" name="NewLanguage.actions.ActionAspectDescriptorImpl" />
+    </file>
+  </root>
+  <root nodeRef="r:df42508e-fce2-4366-a8cb-e9b9faab4a6a(NewLanguage.actions)/8908571758888781992">
+    <file name="node_factories_StructureDefinition.java">
+      <node id="8908571758888782084" at="15,102,16,19" concept="2" />
+      <node id="8908571758888783262" at="16,19,17,37" concept="0" />
+      <node id="8908571758888785392" at="17,37,18,172" concept="0" />
+      <node id="8908571758888781992" at="23,0,24,0" concept="3" trace="name$MnvL" />
+      <node id="8908571758888782064" at="15,0,20,0" concept="1" trace="setup#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;ILorg/jetbrains/mps/openapi/model/SModel;)V" />
+      <scope id="8908571758888782064" at="15,102,18,172">
+        <var name="ddnode" id="8908571758888782087" />
+      </scope>
+      <scope id="8908571758888782064" at="15,0,20,0">
+        <var name="enclosingNode" id="8908571758888782064" />
+        <var name="index" id="8908571758888782064" />
+        <var name="model" id="8908571758888782064" />
+        <var name="newNode" id="8908571758888782064" />
+        <var name="sampleNode" id="8908571758888782064" />
+      </scope>
+      <unit id="8908571758888781992" at="22,0,25,0" name="NewLanguage.actions.node_factories_StructureDefinition$PROPS" />
+      <unit id="8908571758888782064" at="14,0,21,0" name="NewLanguage.actions.node_factories_StructureDefinition$NodeFactory_8908571758888782064" />
+      <unit id="8908571758888781992" at="13,0,26,0" name="NewLanguage.actions.node_factories_StructureDefinition" />
+    </file>
+  </root>
+  <root nodeRef="r:df42508e-fce2-4366-a8cb-e9b9faab4a6a(NewLanguage.actions)/8908571758888872130">
+    <file name="node_factories_Field.java">
+      <node id="8908571758888872202" at="17,102,18,113" concept="2" />
+      <node id="8908571758888875587" at="18,113,19,164" concept="0" />
+      <node id="8908571758888872130" at="24,0,25,0" concept="3" trace="StructureDefinition$3c" />
+      <node id="8908571758888872130" at="28,0,29,0" concept="3" trace="name$MnvL" />
+      <node id="8908571758888872182" at="17,0,21,0" concept="1" trace="setup#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;ILorg/jetbrains/mps/openapi/model/SModel;)V" />
+      <scope id="8908571758888872182" at="17,102,19,164">
+        <var name="node" id="8908571758888872205" />
+      </scope>
+      <scope id="8908571758888872182" at="17,0,21,0">
+        <var name="enclosingNode" id="8908571758888872182" />
+        <var name="index" id="8908571758888872182" />
+        <var name="model" id="8908571758888872182" />
+        <var name="newNode" id="8908571758888872182" />
+        <var name="sampleNode" id="8908571758888872182" />
+      </scope>
+      <unit id="8908571758888872130" at="23,0,26,0" name="NewLanguage.actions.node_factories_Field$CONCEPTS" />
+      <unit id="8908571758888872130" at="27,0,30,0" name="NewLanguage.actions.node_factories_Field$PROPS" />
+      <unit id="8908571758888872182" at="16,0,22,0" name="NewLanguage.actions.node_factories_Field$NodeFactory_8908571758888872182" />
+      <unit id="8908571758888872130" at="15,0,31,0" name="NewLanguage.actions.node_factories_Field" />
+    </file>
+  </root>
+</debug-info>
+

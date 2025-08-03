@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1082485599095:jetbrains.mps.baseLanguage.structure.BlockStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123140:jetbrains.mps.baseLanguage.structure.ConstructorDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1144226303539:jetbrains.mps.baseLanguage.structure.ForeachStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123159:jetbrains.mps.baseLanguage.structure.IfStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242878:jetbrains.mps.baseLanguage.structure.ReturnStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123157:jetbrains.mps.baseLanguage.structure.Statement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070475587102:jetbrains.mps.baseLanguage.structure.SuperConstructorInvocation" />
+  <root>
+    <file name="TypesystemDescriptor.java">
+      <unit at="8,0,28,0" name="NewLanguage.typesystem.TypesystemDescriptor" />
+    </file>
+  </root>
+  <root nodeRef="r:a2b72bb2-ea9c-4bf9-8159-70b29c535031(NewLanguage.typesystem)/8908571758890689806">
+    <file name="TypesystemDescriptor.java">
+      <node id="8908571758890689806" at="10,5,11,90" concept="6" />
+      <node id="8908571758890689806" at="11,90,12,55" concept="2" />
+      <node id="8908571758890689806" at="9,33,13,5" concept="0" />
+      <scope id="8908571758890689806" at="10,5,12,55">
+        <var name="nonTypesystemRule" id="8908571758890689806" />
+      </scope>
+    </file>
+    <file name="check_Between_NonTypesystemRule.java">
+      <node id="8908571758890698201" at="24,7,25,66" concept="6" />
+      <node id="8908571758890698201" at="25,66,26,242" concept="6" />
+      <node id="8908571758890689806" at="30,50,31,31" concept="7" />
+      <node id="8908571758890689806" at="33,68,34,102" concept="7" />
+      <node id="8908571758890689806" at="36,30,37,17" concept="7" />
+      <node id="8908571758890689806" at="41,0,42,0" concept="9" trace="num2$_pcF" />
+      <node id="8908571758890689806" at="42,0,43,0" concept="9" trace="num1$_oXE" />
+      <node id="8908571758890689806" at="46,0,47,0" concept="9" trace="Between$_O" />
+      <node id="8908571758890689806" at="20,0,22,0" concept="1" trace="check_Between_NonTypesystemRule#()V" />
+      <node id="8908571758890689806" at="30,0,33,0" concept="5" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="8908571758890689806" at="33,0,36,0" concept="5" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="8908571758890689806" at="36,0,39,0" concept="5" trace="overrides#()Z" />
+      <node id="8908571758890698201" at="23,126,27,7" concept="0" />
+      <node id="8908571758890689816" at="22,120,28,5" concept="4" />
+      <node id="8908571758890689806" at="22,0,30,0" concept="5" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <scope id="8908571758890689806" at="20,44,20,44" />
+      <scope id="8908571758890689806" at="30,50,31,31" />
+      <scope id="8908571758890689806" at="33,68,34,102" />
+      <scope id="8908571758890689806" at="36,30,37,17" />
+      <scope id="8908571758890689806" at="20,0,22,0" />
+      <scope id="8908571758890698201" at="24,7,26,242">
+        <var name="_reporter_2309309498" id="8908571758890698201" />
+        <var name="errorTarget" id="8908571758890698201" />
+      </scope>
+      <scope id="8908571758890689806" at="30,0,33,0" />
+      <scope id="8908571758890689806" at="33,0,36,0">
+        <var name="argument" id="8908571758890689806" />
+      </scope>
+      <scope id="8908571758890689806" at="36,0,39,0" />
+      <scope id="8908571758890689818" at="23,126,27,7" />
+      <scope id="8908571758890689807" at="22,120,28,5" />
+      <scope id="8908571758890689806" at="22,0,30,0">
+        <var name="between" id="8908571758890689806" />
+        <var name="status" id="8908571758890689806" />
+        <var name="typeCheckingContext" id="8908571758890689806" />
+      </scope>
+      <unit id="8908571758890689806" at="45,0,48,0" name="NewLanguage.typesystem.check_Between_NonTypesystemRule$CONCEPTS" />
+      <unit id="8908571758890689806" at="40,0,44,0" name="NewLanguage.typesystem.check_Between_NonTypesystemRule$PROPS" />
+      <unit id="8908571758890689806" at="19,0,49,0" name="NewLanguage.typesystem.check_Between_NonTypesystemRule" />
+    </file>
+  </root>
+  <root nodeRef="r:a2b72bb2-ea9c-4bf9-8159-70b29c535031(NewLanguage.typesystem)/8908571758890698412">
+    <file name="TypesystemDescriptor.java">
+      <node id="8908571758890698412" at="18,5,19,88" concept="6" />
+      <node id="8908571758890698412" at="19,88,20,55" concept="2" />
+      <node id="8908571758890698412" at="17,5,21,5" concept="0" />
+      <scope id="8908571758890698412" at="18,5,20,55">
+        <var name="nonTypesystemRule" id="8908571758890698412" />
+      </scope>
+    </file>
+    <file name="check_Field_NonTypesystemRule.java">
+      <node id="8908571758890744504" at="27,7,28,66" concept="6" />
+      <node id="8908571758890744504" at="28,66,29,230" concept="6" />
+      <node id="8908571758890755801" at="33,7,34,66" concept="6" />
+      <node id="8908571758890755801" at="34,66,35,227" concept="6" />
+      <node id="8908571758890755836" at="36,7,37,0" concept="8" />
+      <node id="8908571758890744889" at="37,0,38,0" concept="8" />
+      <node id="8908571758890767269" at="41,7,42,66" concept="6" />
+      <node id="8908571758890767269" at="42,66,43,224" concept="6" />
+      <node id="8908571758890767369" at="44,7,45,0" concept="8" />
+      <node id="8908571758890756680" at="45,0,46,0" concept="8" />
+      <node id="8908571758890769125" at="47,5,48,99" concept="6" />
+      <node id="8908571758890774387" at="50,7,51,66" concept="6" />
+      <node id="8908571758890774387" at="51,66,52,228" concept="6" />
+      <node id="8908571758890698412" at="56,50,57,29" concept="7" />
+      <node id="8908571758890698412" at="59,68,60,102" concept="7" />
+      <node id="8908571758890698412" at="62,30,63,17" concept="7" />
+      <node id="8908571758890698412" at="67,0,68,0" concept="9" trace="name$MnvL" />
+      <node id="8908571758890698412" at="71,0,72,0" concept="9" trace="IStructure$z8" />
+      <node id="8908571758890698412" at="72,0,73,0" concept="9" trace="Field$5M" />
+      <node id="8908571758890698412" at="23,0,25,0" concept="1" trace="check_Field_NonTypesystemRule#()V" />
+      <node id="8908571758890698412" at="56,0,59,0" concept="5" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="8908571758890698412" at="59,0,62,0" concept="5" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="8908571758890698412" at="62,0,65,0" concept="5" trace="overrides#()Z" />
+      <node id="8908571758890744504" at="26,153,30,7" concept="0" />
+      <node id="8908571758890755801" at="32,77,36,7" concept="0" />
+      <node id="8908571758890767269" at="40,78,44,7" concept="0" />
+      <node id="8908571758890774387" at="49,101,53,7" concept="0" />
+      <node id="8908571758890726592" at="25,118,31,5" concept="4" />
+      <node id="8908571758890772206" at="48,99,54,5" concept="4" />
+      <node id="8908571758890744888" at="31,5,39,5" concept="4" />
+      <node id="8908571758890756679" at="39,5,47,5" concept="4" />
+      <node id="8908571758890698412" at="25,0,56,0" concept="5" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <scope id="8908571758890698412" at="23,42,23,42" />
+      <scope id="8908571758890698412" at="56,50,57,29" />
+      <scope id="8908571758890698412" at="59,68,60,102" />
+      <scope id="8908571758890698412" at="62,30,63,17" />
+      <scope id="8908571758890698412" at="23,0,25,0" />
+      <scope id="8908571758890744504" at="27,7,29,230">
+        <var name="_reporter_2309309498" id="8908571758890744504" />
+        <var name="errorTarget" id="8908571758890744504" />
+      </scope>
+      <scope id="8908571758890755801" at="33,7,35,227">
+        <var name="_reporter_2309309498" id="8908571758890755801" />
+        <var name="errorTarget" id="8908571758890755801" />
+      </scope>
+      <scope id="8908571758890767269" at="41,7,43,224">
+        <var name="_reporter_2309309498" id="8908571758890767269" />
+        <var name="errorTarget" id="8908571758890767269" />
+      </scope>
+      <scope id="8908571758890774387" at="50,7,52,228">
+        <var name="_reporter_2309309498" id="8908571758890774387" />
+        <var name="errorTarget" id="8908571758890774387" />
+      </scope>
+      <scope id="8908571758890698412" at="56,0,59,0" />
+      <scope id="8908571758890698412" at="59,0,62,0">
+        <var name="argument" id="8908571758890698412" />
+      </scope>
+      <scope id="8908571758890698412" at="62,0,65,0" />
+      <scope id="8908571758890726594" at="26,153,30,7" />
+      <scope id="8908571758890772208" at="49,101,53,7" />
+      <scope id="8908571758890744890" at="32,77,38,0" />
+      <scope id="8908571758890756681" at="40,78,46,0" />
+      <scope id="8908571758890698413" at="25,118,54,5">
+        <var name="structure" id="8908571758890769128" />
+      </scope>
+      <scope id="8908571758890698412" at="25,0,56,0">
+        <var name="field" id="8908571758890698412" />
+        <var name="status" id="8908571758890698412" />
+        <var name="typeCheckingContext" id="8908571758890698412" />
+      </scope>
+      <unit id="8908571758890698412" at="66,0,69,0" name="NewLanguage.typesystem.check_Field_NonTypesystemRule$PROPS" />
+      <unit id="8908571758890698412" at="70,0,74,0" name="NewLanguage.typesystem.check_Field_NonTypesystemRule$CONCEPTS" />
+      <unit id="8908571758890698412" at="22,0,75,0" name="NewLanguage.typesystem.check_Field_NonTypesystemRule" />
+    </file>
+  </root>
+  <root nodeRef="r:a2b72bb2-ea9c-4bf9-8159-70b29c535031(NewLanguage.typesystem)/8908571758890790707">
+    <file name="TypesystemDescriptor.java">
+      <node id="8908571758890790707" at="14,5,15,97" concept="6" />
+      <node id="8908571758890790707" at="15,97,16,55" concept="2" />
+      <node id="8908571758890790707" at="13,5,17,5" concept="0" />
+      <scope id="8908571758890790707" at="14,5,16,55">
+        <var name="nonTypesystemRule" id="8908571758890790707" />
+      </scope>
+    </file>
+    <file name="check_DataDictionary_NonTypesystemRule.java">
+      <node id="8908571758890796663" at="28,7,29,66" concept="6" />
+      <node id="8908571758890796663" at="29,66,30,243" concept="6" />
+      <node id="8908571758890832214" at="34,7,35,66" concept="6" />
+      <node id="8908571758890832214" at="35,66,36,244" concept="6" />
+      <node id="8908571758890796882" at="37,7,38,0" concept="8" />
+      <node id="8908571758890841449" at="40,101,41,30" concept="6" />
+      <node id="8908571758890841868" at="41,30,42,29" concept="6" />
+      <node id="8908571758890846895" at="43,68,44,29" concept="2" />
+      <node id="8908571758890841909" at="44,29,45,0" concept="8" />
+      <node id="8908571758890857404" at="47,70,48,28" concept="2" />
+      <node id="8908571758890854608" at="48,28,49,0" concept="8" />
+      <node id="8908571758890861702" at="51,68,52,28" concept="2" />
+      <node id="8908571758890872660" at="54,70,55,28" concept="2" />
+      <node id="8908571758890876192" at="57,71,58,29" concept="2" />
+      <node id="8908571758890908333" at="63,13,64,72" concept="6" />
+      <node id="8908571758890908333" at="64,72,65,231" concept="6" />
+      <node id="8908571758890832290" at="69,7,70,0" concept="8" />
+      <node id="8908571758890790707" at="73,50,74,38" concept="7" />
+      <node id="8908571758890790707" at="76,68,77,102" concept="7" />
+      <node id="8908571758890790707" at="79,30,80,17" concept="7" />
+      <node id="8908571758890796626" at="82,52,83,40" concept="7" />
+      <node id="8908571758890790707" at="87,0,88,0" concept="9" trace="name$MnvL" />
+      <node id="8908571758890790707" at="91,0,92,0" concept="9" trace="predefinedDomains$WKUU" />
+      <node id="8908571758890790707" at="95,0,96,0" concept="9" trace="Bool$Z5" />
+      <node id="8908571758890790707" at="96,0,97,0" concept="9" trace="String$C7" />
+      <node id="8908571758890790707" at="97,0,98,0" concept="9" trace="Date$ca" />
+      <node id="8908571758890790707" at="98,0,99,0" concept="9" trace="Double$bc" />
+      <node id="8908571758890790707" at="99,0,100,0" concept="9" trace="Integer$B9" />
+      <node id="8908571758890790707" at="100,0,101,0" concept="9" trace="DataDictionary$QO" />
+      <node id="8908571758890790707" at="24,0,26,0" concept="1" trace="check_DataDictionary_NonTypesystemRule#()V" />
+      <node id="8908571758890859776" at="50,7,53,7" concept="4" />
+      <node id="8908571758890869788" at="53,7,56,7" concept="4" />
+      <node id="8908571758890875032" at="56,7,59,7" concept="4" />
+      <node id="8908571758890790707" at="73,0,76,0" concept="5" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="8908571758890790707" at="76,0,79,0" concept="5" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="8908571758890790707" at="79,0,82,0" concept="5" trace="overrides#()Z" />
+      <node id="8908571758890796626" at="82,0,85,0" concept="10" trace="isEmptyString#(Ljava/lang/String;)Z" />
+      <node id="8908571758890796663" at="27,88,31,7" concept="0" />
+      <node id="8908571758890832214" at="33,117,37,7" concept="0" />
+      <node id="8908571758890841908" at="42,29,46,7" concept="4" />
+      <node id="8908571758890854607" at="46,7,50,7" concept="4" />
+      <node id="8908571758890908333" at="62,94,66,13" concept="0" />
+      <node id="8908571758890790723" at="26,127,32,5" concept="4" />
+      <node id="8908571758890901358" at="61,30,67,11" concept="4" />
+      <node id="8908571758890796881" at="32,5,39,5" concept="4" />
+      <node id="8908571758890899486" at="60,100,68,9" concept="4" />
+      <node id="8908571758890876246" at="59,7,69,7" concept="3" />
+      <node id="8908571758890832289" at="39,5,71,5" concept="3" />
+      <node id="8908571758890790707" at="26,0,73,0" concept="5" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <scope id="8908571758890790707" at="24,51,24,51" />
+      <scope id="8908571758890859778" at="51,68,52,28" />
+      <scope id="8908571758890869790" at="54,70,55,28" />
+      <scope id="8908571758890875034" at="57,71,58,29" />
+      <scope id="8908571758890790707" at="73,50,74,38" />
+      <scope id="8908571758890790707" at="76,68,77,102" />
+      <scope id="8908571758890790707" at="79,30,80,17" />
+      <scope id="8908571758890796626" at="82,52,83,40" />
+      <scope id="8908571758890790707" at="24,0,26,0" />
+      <scope id="8908571758890796663" at="28,7,30,243">
+        <var name="_reporter_2309309498" id="8908571758890796663" />
+        <var name="errorTarget" id="8908571758890796663" />
+      </scope>
+      <scope id="8908571758890832214" at="34,7,36,244">
+        <var name="_reporter_2309309498" id="8908571758890832214" />
+        <var name="errorTarget" id="8908571758890832214" />
+      </scope>
+      <scope id="8908571758890841910" at="43,68,45,0" />
+      <scope id="8908571758890854609" at="47,70,49,0" />
+      <scope id="8908571758890908333" at="63,13,65,231">
+        <var name="_reporter_2309309498" id="8908571758890908333" />
+        <var name="errorTarget" id="8908571758890908333" />
+      </scope>
+      <scope id="8908571758890790707" at="73,0,76,0" />
+      <scope id="8908571758890790707" at="76,0,79,0">
+        <var name="argument" id="8908571758890790707" />
+      </scope>
+      <scope id="8908571758890790707" at="79,0,82,0" />
+      <scope id="8908571758890796626" at="82,0,85,0">
+        <var name="str" id="8908571758890796626" />
+      </scope>
+      <scope id="8908571758890790725" at="27,88,31,7" />
+      <scope id="8908571758890901360" at="62,94,66,13" />
+      <scope id="8908571758890796883" at="33,117,38,0" />
+      <scope id="8908571758890899488" at="61,30,67,11" />
+      <scope id="8908571758890876248" at="60,100,68,9" />
+      <scope id="8908571758890876246" at="59,7,69,7">
+        <var name="node" id="8908571758890876249" />
+      </scope>
+      <scope id="8908571758890832291" at="40,101,70,0">
+        <var name="current" id="8908571758890841452" />
+        <var name="instance" id="8908571758890841871" />
+      </scope>
+      <scope id="8908571758890832289" at="39,5,71,5">
+        <var name="pDomain" id="8908571758890832292" />
+      </scope>
+      <scope id="8908571758890790708" at="26,127,71,5" />
+      <scope id="8908571758890790707" at="26,0,73,0">
+        <var name="dataDictionary" id="8908571758890790707" />
+        <var name="status" id="8908571758890790707" />
+        <var name="typeCheckingContext" id="8908571758890790707" />
+      </scope>
+      <unit id="8908571758890790707" at="86,0,89,0" name="NewLanguage.typesystem.check_DataDictionary_NonTypesystemRule$PROPS" />
+      <unit id="8908571758890790707" at="90,0,93,0" name="NewLanguage.typesystem.check_DataDictionary_NonTypesystemRule$LINKS" />
+      <unit id="8908571758890790707" at="94,0,102,0" name="NewLanguage.typesystem.check_DataDictionary_NonTypesystemRule$CONCEPTS" />
+      <unit id="8908571758890790707" at="23,0,103,0" name="NewLanguage.typesystem.check_DataDictionary_NonTypesystemRule" />
+    </file>
+  </root>
+  <root nodeRef="r:a2b72bb2-ea9c-4bf9-8159-70b29c535031(NewLanguage.typesystem)/8908571758890938929">
+    <file name="quick_fix_default_string_value_QuickFix.java">
+      <node id="8908571758890938929" at="13,52,14,117" concept="11" />
+      <node id="8908571758890942126" at="16,35,17,143" concept="2" />
+      <node id="8908571758890938929" at="21,0,22,0" concept="9" trace="name$MnvL" />
+      <node id="8908571758890938929" at="13,0,16,0" concept="1" trace="quick_fix_default_string_value_QuickFix#()V" />
+      <node id="8908571758890938929" at="16,0,19,0" concept="5" trace="execute#(Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <scope id="8908571758890938929" at="13,52,14,117" />
+      <scope id="8908571758890938931" at="16,35,17,143" />
+      <scope id="8908571758890938929" at="13,0,16,0" />
+      <scope id="8908571758890938929" at="16,0,19,0">
+        <var name="node" id="8908571758890938929" />
+      </scope>
+      <unit id="8908571758890938929" at="20,0,23,0" name="NewLanguage.typesystem.quick_fix_default_string_value_QuickFix$PROPS" />
+      <unit id="8908571758890938929" at="12,0,24,0" name="NewLanguage.typesystem.quick_fix_default_string_value_QuickFix" />
+    </file>
+  </root>
+  <root nodeRef="r:a2b72bb2-ea9c-4bf9-8159-70b29c535031(NewLanguage.typesystem)/8908571758890951829">
+    <file name="TypesystemDescriptor.java">
+      <node id="8908571758890951829" at="22,5,23,89" concept="6" />
+      <node id="8908571758890951829" at="23,89,24,55" concept="2" />
+      <node id="8908571758890951829" at="21,5,25,5" concept="0" />
+      <scope id="8908571758890951829" at="22,5,24,55">
+        <var name="nonTypesystemRule" id="8908571758890951829" />
+      </scope>
+    </file>
+    <file name="check_String_NonTypesystemRule.java">
+      <node id="8908571758890951829" at="23,50,24,30" concept="7" />
+      <node id="8908571758890951829" at="26,68,27,102" concept="7" />
+      <node id="8908571758890951829" at="29,30,30,17" concept="7" />
+      <node id="8908571758890951829" at="34,0,35,0" concept="9" trace="name$MnvL" />
+      <node id="8908571758890951829" at="38,0,39,0" concept="9" trace="String$C7" />
+      <node id="8908571758890951829" at="17,0,19,0" concept="1" trace="check_String_NonTypesystemRule#()V" />
+      <node id="8908571758890953235" at="19,119,21,5" concept="4" />
+      <node id="8908571758890951829" at="23,0,26,0" concept="5" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="8908571758890951829" at="26,0,29,0" concept="5" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="8908571758890951829" at="29,0,32,0" concept="5" trace="overrides#()Z" />
+      <node id="8908571758890951829" at="19,0,23,0" concept="5" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <scope id="8908571758890951829" at="17,43,17,43" />
+      <scope id="8908571758890953237" at="20,141,20,141" />
+      <scope id="8908571758890951829" at="23,50,24,30" />
+      <scope id="8908571758890951829" at="26,68,27,102" />
+      <scope id="8908571758890951829" at="29,30,30,17" />
+      <scope id="8908571758890951829" at="17,0,19,0" />
+      <scope id="8908571758890951830" at="19,119,21,5" />
+      <scope id="8908571758890951829" at="23,0,26,0" />
+      <scope id="8908571758890951829" at="26,0,29,0">
+        <var name="argument" id="8908571758890951829" />
+      </scope>
+      <scope id="8908571758890951829" at="29,0,32,0" />
+      <scope id="8908571758890951829" at="19,0,23,0">
+        <var name="status" id="8908571758890951829" />
+        <var name="string" id="8908571758890951829" />
+        <var name="typeCheckingContext" id="8908571758890951829" />
+      </scope>
+      <unit id="8908571758890951829" at="33,0,36,0" name="NewLanguage.typesystem.check_String_NonTypesystemRule$PROPS" />
+      <unit id="8908571758890951829" at="37,0,40,0" name="NewLanguage.typesystem.check_String_NonTypesystemRule$CONCEPTS" />
+      <unit id="8908571758890951829" at="16,0,41,0" name="NewLanguage.typesystem.check_String_NonTypesystemRule" />
+    </file>
+  </root>
+</debug-info>
+
